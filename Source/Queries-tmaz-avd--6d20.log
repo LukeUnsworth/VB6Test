@@ -1,0 +1,5 @@
+Line 17: Class MSComDlg.CommonDialog of control CommonDialogAttach was not a loaded control class.
+Line 236: Class MSFlexGridLib.MSFlexGrid of control grd1 was not a loaded control class.
+Line 305: Class MSComCtl2.DTPicker of control dtpInvDate was not a loaded control class.
+Line 317: Class MSComCtl2.DTPicker of control dtpDelDate was not a loaded control class.
+Line 337: Class MSComCtl2.DTPicker of control dtpRecDate was not a loaded control class.

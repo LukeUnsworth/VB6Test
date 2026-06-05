@@ -1,0 +1,358 @@
+VERSION 5.00
+Begin VB.Form NotesNew 
+   Appearance      =   0  'Flat
+   AutoRedraw      =   -1  'True
+   Caption         =   "Order / Call-Off Notes"
+   ClientHeight    =   6240
+   ClientLeft      =   150
+   ClientTop       =   645
+   ClientWidth     =   7965
+   ControlBox      =   0   'False
+   ForeColor       =   &H80000008&
+   Icon            =   "NotesNew.frx":0000
+   LinkTopic       =   "Form1"
+   MaxButton       =   0   'False
+   MinButton       =   0   'False
+   PaletteMode     =   1  'UseZOrder
+   ScaleHeight     =   6240
+   ScaleWidth      =   7965
+   StartUpPosition =   1  'CenterOwner
+   Begin VB.TextBox txtCoffNotes 
+      Height          =   1005
+      Left            =   120
+      MultiLine       =   -1  'True
+      ScrollBars      =   2  'Vertical
+      TabIndex        =   1
+      Top             =   2370
+      Width           =   7710
+   End
+   Begin VB.TextBox txtImpNotes 
+      Height          =   1005
+      Left            =   120
+      MultiLine       =   -1  'True
+      ScrollBars      =   2  'Vertical
+      TabIndex        =   0
+      Top             =   1050
+      Width           =   7710
+   End
+   Begin VB.CommandButton cmdexit 
+      Caption         =   "&Close"
+      Height          =   345
+      Left            =   6750
+      TabIndex        =   4
+      Top             =   15
+      Width           =   1215
+   End
+   Begin VB.CommandButton cmdMyNotesOnly 
+      Caption         =   "See My Notes Only"
+      Height          =   345
+      Left            =   2190
+      TabIndex        =   6
+      TabStop         =   0   'False
+      Top             =   15
+      Visible         =   0   'False
+      Width           =   1755
+   End
+   Begin VB.CommandButton Command1 
+      Caption         =   "Insert &Date/Time~User"
+      Height          =   345
+      Left            =   15
+      TabIndex        =   5
+      TabStop         =   0   'False
+      Top             =   15
+      Width           =   2055
+   End
+   Begin VB.CommandButton cmdDelete 
+      Appearance      =   0  'Flat
+      BackColor       =   &H80000005&
+      Caption         =   "Delete notes"
+      Height          =   345
+      Left            =   4065
+      TabIndex        =   7
+      TabStop         =   0   'False
+      Top             =   15
+      Visible         =   0   'False
+      Width           =   1230
+   End
+   Begin VB.CommandButton cmdAttach 
+      Appearance      =   0  'Flat
+      BackColor       =   &H80000005&
+      Caption         =   "&Save"
+      Height          =   345
+      Left            =   5415
+      TabIndex        =   3
+      Top             =   15
+      Visible         =   0   'False
+      Width           =   1215
+   End
+   Begin VB.TextBox txtNotes 
+      Height          =   2415
+      Left            =   120
+      MultiLine       =   -1  'True
+      ScrollBars      =   2  'Vertical
+      TabIndex        =   2
+      Top             =   3690
+      Width           =   7710
+   End
+   Begin VB.Label lblGenNotes 
+      Caption         =   "General Notes:"
+      BeginProperty Font 
+         Name            =   "MS Sans Serif"
+         Size            =   8.25
+         Charset         =   0
+         Weight          =   700
+         Underline       =   0   'False
+         Italic          =   0   'False
+         Strikethrough   =   0   'False
+      EndProperty
+      ForeColor       =   &H0000C000&
+      Height          =   240
+      Left            =   120
+      TabIndex        =   11
+      Top             =   3465
+      Width           =   2115
+   End
+   Begin VB.Label lblCoffNotes 
+      Caption         =   "Notes For Call-Off:"
+      BeginProperty Font 
+         Name            =   "MS Sans Serif"
+         Size            =   8.25
+         Charset         =   0
+         Weight          =   700
+         Underline       =   0   'False
+         Italic          =   0   'False
+         Strikethrough   =   0   'False
+      EndProperty
+      ForeColor       =   &H000080FF&
+      Height          =   240
+      Left            =   120
+      TabIndex        =   10
+      Top             =   2145
+      Width           =   2115
+   End
+   Begin VB.Label lblImpNotes 
+      Caption         =   "Important Notes:"
+      BeginProperty Font 
+         Name            =   "MS Sans Serif"
+         Size            =   8.25
+         Charset         =   0
+         Weight          =   700
+         Underline       =   0   'False
+         Italic          =   0   'False
+         Strikethrough   =   0   'False
+      EndProperty
+      ForeColor       =   &H000000FF&
+      Height          =   240
+      Left            =   120
+      TabIndex        =   9
+      Top             =   825
+      Width           =   2115
+   End
+   Begin VB.Label lblQCR 
+      Alignment       =   2  'Center
+      BeginProperty Font 
+         Name            =   "MS Sans Serif"
+         Size            =   12
+         Charset         =   0
+         Weight          =   700
+         Underline       =   0   'False
+         Italic          =   0   'False
+         Strikethrough   =   0   'False
+      EndProperty
+      ForeColor       =   &H000000FF&
+      Height          =   300
+      Left            =   105
+      TabIndex        =   8
+      Top             =   450
+      Width           =   7710
+   End
+   Begin VB.Shape Shape1 
+      BackColor       =   &H8000000F&
+      BackStyle       =   1  'Opaque
+      BorderStyle     =   0  'Transparent
+      Height          =   375
+      Left            =   0
+      Top             =   0
+      Width           =   9255
+   End
+End
+Attribute VB_Name = "NotesNew"
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = False
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Explicit
+
+
+Dim storeImpNotes As String
+Dim StoreCoffNotes As String
+Dim StoreNotes As String
+Dim WhichNotes As String
+Private Sub cmdAttach_Click()
+
+'If Not hqversion Then
+'RefreshAfterNotes = False
+'frmbrick.Data1.Recordset.Edit
+'frmbrick.Data1.Recordset!ImportantNotes = txtImpNotes
+'frmbrick.Data1.Recordset!CallOffnotes = txtCoffNotes
+'frmbrick.Data1.Recordset!notes = txtNotes
+'frmbrick.Data1.Recordset.Update
+'End If
+
+Unload Me
+
+End Sub
+
+Private Sub cmdDelete_Click()
+
+'response = MsgBox("YOU ARE ABOUT TO DELETE THE NOTES ON ORDER " & frmbrick.txtOrderNo & Chr(10) & " " & Chr(10) & "If you click Yes, you won't be able to undo this delete operation." & Chr(10) & "Are you sure you want to delete these notes?", vbYesNo + vbExclamation, "Delete Notes....")
+'If response = vbNo Then Exit Sub
+'txtNotes = gstrEmptyString
+'frmbrick.txtNotes = gstrEmptyString
+'frmbrick.imgnote = Menu.imgEmptyNote
+
+cmdExit_Click
+
+End Sub
+
+Private Sub cmdExit_Click()
+
+lblQCR.Caption = ""
+
+txtImpNotes = ""
+txtCoffNotes = ""
+txtNotes.Text = ""
+
+storeImpNotes = ""
+StoreCoffNotes = ""
+StoreNotes = ""
+
+Unload Me
+
+End Sub
+
+Private Sub Command1_Click()
+Dim worknotes As String
+
+worknotes = Format(Now, "dd/mm/yyyy h:mm") & "~"
+worknotes = worknotes & DBUser & " " & vbCrLf
+
+If WhichNotes = "Imp" Then
+txtImpNotes = worknotes & txtImpNotes
+SendKeys "{END}"
+txtImpNotes.SetFocus
+Else
+    If WhichNotes = "Coff" Then
+    txtCoffNotes = worknotes & txtCoffNotes
+    SendKeys "{END}"
+    txtCoffNotes.SetFocus
+    Else
+        If WhichNotes = "Gen" Then
+        txtNotes = worknotes & txtNotes
+        SendKeys "{END}"
+        txtNotes.SetFocus
+        End If
+    End If
+End If
+
+End Sub
+
+Private Sub Form_Deactivate()
+
+lblQCR.Caption = ""
+
+txtImpNotes = ""
+txtCoffNotes = ""
+txtNotes.Text = ""
+
+Unload NotesNew
+
+End Sub
+
+Private Sub Form_Load()
+
+'If Not hqversion Then
+'Command1.Visible = True
+'cmdexit.Caption = "Close" '"Save + Close"
+'cmdAttach.Visible = True
+'Else
+    Command1.Visible = False
+    cmdexit.Caption = "Close"
+    cmdAttach.Visible = False
+'End If
+
+storeImpNotes = llun(rsSopHeadeR!ImportantNotes) 'llun(rsOrdHead!ImportantNotes)
+StoreCoffNotes = llun(rsSopHeadeR!CallOffNotes) 'llun(rsOrdHead!CallOffNotes)
+StoreNotes = llun(rsSopHeadeR!notes) 'llun(rsOrdHead!notes)
+
+txtImpNotes = storeImpNotes
+txtCoffNotes = StoreCoffNotes
+txtNotes = StoreNotes
+
+End Sub
+
+Private Sub Form_LostFocus()
+
+lblQCR.Caption = ""
+
+txtImpNotes = ""
+txtCoffNotes = ""
+txtNotes.Text = ""
+
+storeImpNotes = ""
+StoreCoffNotes = ""
+StoreNotes = ""
+
+Unload NotesNew
+
+End Sub
+
+Private Sub Form_Terminate()
+
+lblQCR.Caption = ""
+
+txtImpNotes = ""
+txtCoffNotes = ""
+txtNotes.Text = ""
+
+storeImpNotes = ""
+StoreCoffNotes = ""
+StoreNotes = ""
+
+Unload NotesNew
+
+End Sub
+
+Private Sub Form_Unload(Cancel As Integer)
+
+lblQCR.Caption = ""
+
+txtImpNotes = ""
+txtCoffNotes = ""
+txtNotes.Text = ""
+
+storeImpNotes = ""
+StoreCoffNotes = ""
+StoreNotes = ""
+
+Unload NotesNew
+
+End Sub
+
+Private Sub txtCoffNotes_GotFocus()
+
+WhichNotes = "Coff"
+
+End Sub
+
+Private Sub txtImpNotes_GotFocus()
+
+WhichNotes = "Imp"
+
+End Sub
+
+Private Sub txtnotes_GotFocus()
+
+WhichNotes = "Gen"
+
+End Sub

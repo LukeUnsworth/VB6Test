@@ -1,0 +1,4 @@
+Line 104: Class MSComCtl2.DTPicker of control dtpInvCrCountFrom was not a loaded control class.
+Line 116: Class MSFlexGridLib.MSFlexGrid of control grdInvCrCount was not a loaded control class.
+Line 134: Class MSComCtl2.DTPicker of control dtpInvCrCountTo was not a loaded control class.
+Line 370: Class MSComDlg.CommonDialog of control CmDialog1 was not a loaded control class.

@@ -1,0 +1,6 @@
+Line 169: Class MSMask.MaskEdBox of control txtDocDate was not a loaded control class.
+Line 182: Class MSFlexGridLib.MSFlexGrid of control grdDebits was not a loaded control class.
+Line 199: Class MSFlexGridLib.MSFlexGrid of control grdCredits was not a loaded control class.
+Line 216: Class MSMask.MaskEdBox of control txtCredNet was not a loaded control class.
+Line 230: Class MSMask.MaskEdBox of control txtCredTax was not a loaded control class.
+Line 244: Class MSMask.MaskEdBox of control txtCredGross was not a loaded control class.

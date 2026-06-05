@@ -1,0 +1,444 @@
+[Root]
+Most Recent Package=Brick Invoicing
+
+
+[Package|Brick Invoicing Set Up Utility|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=T:\Graeme Thomson\Code\BrickSetUp
+
+[Package|Brick Invoicing Set Up Utility|Configure DAO ISAMs]
+Applicable=Yes
+Text=No
+Excel=No
+Lotus=No
+Xbase=No
+Exchange=No
+Paradox=No
+Jet 2.x=No
+
+[Package|Brick Invoicing Set Up Utility|Configure DAO ODBC]
+JetWorkspace=Yes
+ODBCDirect=Yes
+
+[Package|Brick Invoicing Set Up Utility|Files Found]
+
+[Package|Brick Invoicing Set Up Utility|Files Released]
+
+[Package|Brick Invoicing Set Up Utility|Missing Dependency Information]
+
+[Package|Brick Invoicing Set Up Utility|Out-of-Date Dependency Information]
+
+[Package|Brick Invoicing Set Up Utility|Files Added]
+
+[Package|Brick Invoicing Set Up Utility|Files Removed]
+
+[Package|Brick Invoicing Set Up Utility|Files In Project]
+T:\MJB Work\Brick Invoicing\Brickinv.exe=Yes
+C:\WINDOWS\SYSTEM\MSVBVM60.DLL=Yes
+C:\WINDOWS\SYSTEM\OLEAUT32.DLL=Yes
+C:\WINDOWS\SYSTEM\OLEPRO32.DLL=Yes
+C:\WINDOWS\SYSTEM\ASYCFILT.DLL=Yes
+C:\WINDOWS\SYSTEM\STDOLE2.TLB=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files\Common Files\Microsoft Shared\DAO\dao350.dll=Yes
+C:\WINDOWS\SYSTEM\MSJET35.DLL=Yes
+C:\WINDOWS\SYSTEM\msjter35.dll=Yes
+C:\WINDOWS\SYSTEM\msjint35.dll=Yes
+C:\WINDOWS\SYSTEM\VBAJET32.DLL=Yes
+C:\WINDOWS\SYSTEM\EXPSRV.DLL=Yes
+C:\WINDOWS\SYSTEM\msrd2x35.dll=Yes
+C:\WINDOWS\SYSTEM\MSREPL35.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\WINDOWS\SYSTEM\VB5DB.dll=Yes
+C:\WINDOWS\SYSTEM\MSFLXGRD.OCX=Yes
+C:\WINDOWS\SYSTEM\MSMASK32.OCX=Yes
+C:\WINDOWS\SYSTEM\MSRdo20.dll=Yes
+C:\WINDOWS\SYSTEM\rdocurs.dll=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\SYSTEM\VB6STKIT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|Brick Invoicing Set Up Utility|Configure Registry Files]
+Applicable=No
+
+[Package|Brick Invoicing Set Up Utility|Configure Remote Servers]
+Applicable=No
+
+[Package|Brick Invoicing Set Up Utility|Install Locations]
+T:\MJB Work\Brick Invoicing\Brickinv.exe=$(AppPath)
+C:\WINDOWS\SYSTEM\MSVBVM60.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Common Files\Microsoft Shared\DAO\dao350.dll=$(MSDAOPath)
+C:\WINDOWS\SYSTEM\MSJET35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msjter35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msjint35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\VBAJET32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\EXPSRV.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msrd2x35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\VB5DB.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSFLXGRD.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSMASK32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSRdo20.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\rdocurs.dll=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\SYSTEM\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|Brick Invoicing Set Up Utility|Configure Shared Files]
+Applicable=Yes
+T:\MJB Work\Brick Invoicing\Brickinv.exe=No
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=No
+
+[Package|Brick Invoicing Set Up Utility|Distribution]
+Type=multi
+Size=1.44 MB
+Title=BrickInvoicing
+
+[Package|Brick Invoicing Set Up Utility|IconGroups]
+Group0=BrickInvoicing
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|Brick Invoicing Set Up Utility|BrickInvoicing]
+Icon1=Brickinv.exe
+Title1=BrickInvoicing
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Brick Invoicing Set Up Utility|Package]
+PackageFolder=T:\Graeme Thomson\Code\BrickSetUp
+ProjectFolder=T:\MJB Work\Brick Invoicing
+ServerSideCab=
+File1=T:\Graeme Thomson\Code\BrickSetUp\setup.exe
+File2=T:\Graeme Thomson\Code\BrickSetUp\Setup.Lst
+File3=T:\Graeme Thomson\Code\BrickSetUp\Bricki1.CAB
+File4=T:\Graeme Thomson\Code\BrickSetUp\Bricki2.CAB
+File5=T:\Graeme Thomson\Code\BrickSetUp\Bricki3.CAB
+File6=T:\Graeme Thomson\Code\BrickSetUp\Bricki4.CAB
+File7=T:\Graeme Thomson\Code\BrickSetUp\Bricki5.CAB
+File8=T:\Graeme Thomson\Code\BrickSetUp\Bricki6.CAB
+File9=T:\Graeme Thomson\Code\BrickSetUp\Bricki7.CAB
+File10=T:\Graeme Thomson\Code\BrickSetUp\Bricki8.CAB
+File11=T:\Graeme Thomson\Code\BrickSetUp\Bricki9.CAB
+File12=T:\Graeme Thomson\Code\BrickSetUp\Bricki10.CAB
+Handler1=PDWizard.FloppyDplySubWiz
+Handler2=PDWizard.FolderDplySubWiz
+Handler3=PDWizard.WebPostDplySubWiz
+
+
+[Package|Brick Invoicing|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Users\SEJ\Taylor Maxwell Group Ltd\ITProgs - Documents\Brick\Head Office Programs\Invoicing\NEW Wizard
+
+[Package|Brick Invoicing|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Brick Invoicing|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Brick Invoicing|Files Found]
+craxdrt.dll=C:\Program Files (x86)\Business Objects\Common\3.5\bin\craxdrt.dll
+
+[Package|Brick Invoicing|Files Released]
+fssl-1-2-1-1.dll=
+libOCAHelperw-2-13.dll=
+ebus-3-3-2-4.dll=
+etc-1-0-12-3.dll=
+keycode.dll=
+u2dpost.dll=
+u2fxml.dll=
+u2fsepv.dll=
+libOCASecurityw-1-6.dll=
+cxlibw-2-6.dll=
+cslibu-2-0-0.dll=
+
+[Package|Brick Invoicing|Missing Dependency Information]
+C:\WINDOWS\system32\FM20.DLL=
+C:\Program Files\Common Files\microsoft shared\Dexterity\GPConn.dll=
+C:\Windows\System32\msxml4.dll=
+C:\Windows\SysWOW64\FM20.DLL=
+C:\Windows\System32\msxml6.dll=
+C:\Program Files (x86)\Microsoft Office\Office14\EXCEL.EXE=
+C:\Windows\SysWOW64\Redemption.dll=
+C:\Windows\SysWOW64\bzpdfc.dll=
+C:\Program Files (x86)\Common Files\microsoft shared\Dexterity\GPConn.dll=
+C:\Program Files (x86)\Common Files\System\ado\msado60_Backcompat_i386.tlb=
+C:\Program Files (x86)\Microsoft Office\root\VFS\SystemX86\FM20.DLL=
+C:\Program Files (x86)\Microsoft Office\root\Office16\EXCEL.EXE=
+C:\Windows\SysWOW64\msado60_Backcompat_i386.tlb=
+C:\Windows\System32\wiaaut.dll=
+C:\Windows\SysWOW64\msxml6.dll=
+C:\Program Files\Common Files\Bullzip\PDF Printer\API\COM\bzpdfc.dll=
+C:\Windows\SysWOW64\DBGRID32.OCX=
+
+[Package|Brick Invoicing|Out-of-Date Dependency Information]
+C:\WINDOWS\system32\comctl32.ocx=
+C:\Windows\SysWOW64\COMCTL32.OCX=
+
+[Package|Brick Invoicing|Files Added]
+
+[Package|Brick Invoicing|Files Removed]
+
+[Package|Brick Invoicing|Files In Project]
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\msjet40.dll=Yes
+C:\WINDOWS\system32\msjter40.dll=Yes
+C:\WINDOWS\system32\msjint40.dll=Yes
+C:\WINDOWS\system32\vbajet32.dll=Yes
+C:\WINDOWS\system32\expsrv.dll=Yes
+C:\WINDOWS\system32\mswstr10.dll=Yes
+C:\WINDOWS\system32\mswdat10.dll=Yes
+C:\WINDOWS\system32\msrd2x40.dll=Yes
+C:\WINDOWS\system32\msrd3x40.dll=Yes
+C:\WINDOWS\system32\msrepl40.dll=Yes
+C:\WINDOWS\system32\msjtes40.dll=Yes
+C:\WINDOWS\system32\VB5DB.DLL=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Users\SEJ\Desktop\BrickInv.exe=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files (x86)\Common Files\microsoft shared\DAO\dao360.dll=Yes
+C:\Windows\SysWOW64\Redemption.dll=Yes
+C:\Windows\SysWOW64\MSFLXGRD.OCX=Yes
+C:\Windows\SysWOW64\MSMASK32.OCX=Yes
+C:\Windows\SysWOW64\comdlg32.ocx=Yes
+C:\Windows\SysWOW64\MSCOMCT2.OCX=Yes
+C:\Windows\SysWOW64\COMCTL32.OCX=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\Windows\SysWOW64\msado60_Backcompat_i386.tlb=Yes
+C:\Program Files\Common Files\Microsoft Shared\Dexterity\GPConn.dll=Yes
+C:\Program Files (x86)\Microsoft Office\root\Office16\EXCEL.EXE=Yes
+C:\Program Files (x86)\Microsoft Office\root\VFS\SystemX86\FM20.DLL=Yes
+C:\Program Files\Common Files\Bullzip\PDF Printer\API\COM\bzpdfc.dll=Yes
+C:\Windows\SysWOW64\msxml6.dll=Yes
+C:\Windows\System32\wiaaut.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\crystalreportviewers115\ActiveXControls\CRViewer.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\craxdrt.dll=Yes
+C:\Windows\System32\usp10.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\craxddrt.dll=Yes
+C:\Windows\System32\msvcr71.dll=Yes
+C:\Windows\System32\mfc71u.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crtowords_en.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\ufmanager.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u2l2000.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u2lcom.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u2ldts.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u2lexch.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u2lfinra.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u252000.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\U25dts.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u25samp1.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\Implode.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crqe.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crdb_ado.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crdb_dao.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crdb_odbc.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\querybuilder.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\sscsdk80.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\chartui.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\CRAnalyzer.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\p2ixbse.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crdb_dictionary.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\filedialog.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\sacommoncontrols.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crxf_pdf.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\ExportModeller.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crtslv.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crxf_rtf.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crxf_wordw.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crxf_xls.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u2fcr.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u2ftext.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u2ddisk.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u2dapp.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crdeploy.reg=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\saxserialize.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\saxmlserialize.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\sacommlayer.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\prompt.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\ParameterDesigner.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crlov.dll=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\xerces-c_2_1_0.dll=Yes
+C:\Windows\System32\atl71.dll=Yes
+C:\Windows\System32\msvcp71.dll=Yes
+C:\Windows\SysWOW64\MSHFLXGD.OCX=Yes
+C:\Windows\SysWOW64\MSSTDFMT.DLL=Yes
+C:\Windows\WinSxS\x86_microsoft.windows.gdiplus_6595b64144ccf1df_1.1.18362.356_none_5f5cd939821dcaa0\GdiPlus.dll=Yes
+C:\Windows\SysWOW64\DBGRID32.OCX=Yes
+
+[Package|Brick Invoicing|Configure Registry Files]
+Applicable=Yes
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crdeploy.reg=Register
+
+[Package|Brick Invoicing|Configure Remote Servers]
+Applicable=No
+
+[Package|Brick Invoicing|Install Locations]
+C:\Documents and Settings\SEJ\Desktop\brickinv.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Common Files\Microsoft Shared\DAO\dao360.dll=$(MSDAOPath)
+C:\WINDOWS\system32\msjet40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\msjter40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\msjint40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\vbajet32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\expsrv.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\mswstr10.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\mswdat10.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\msrd2x40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\msrd3x40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\msrepl40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\msjtes40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\VB5DB.DLL=$(WinSysPath)
+C:\WINDOWS\system32\msflxgrd.ocx=$(WinSysPath)
+C:\WINDOWS\system32\msmask32.ocx=$(WinSysPath)
+C:\WINDOWS\system32\FM20.DLL=$(WinSysPath)
+C:\WINDOWS\system32\comdlg32.ocx=$(WinSysPath)
+C:\WINDOWS\system32\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINDOWS\system32\comctl32.ocx=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Users\SEJ\Desktop\BrickInv.exe=$(AppPath)
+C:\Program Files\Common Files\System\ado\msado28.tlb=$(WinSysPath)
+C:\Windows\System32\msxml4.dll=$(WinSysPath)
+C:\Program Files\Common Files\microsoft shared\Dexterity\GPConn.dll=$(WinSysPath)
+C:\Windows\System32\bzpdfc.dll=$(WinSysPath)
+C:\Windows\System32\Redemption.dll=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\microsoft shared\DAO\dao360.dll=$(MSDAOPath)
+C:\Program Files (x86)\Common Files\System\ado\msado60_Backcompat_i386.tlb=$(WinSysPath)
+C:\Program Files (x86)\Common Files\microsoft shared\Dexterity\GPConn.dll=$(WinSysPath)
+C:\Windows\SysWOW64\bzpdfc.dll=$(WinSysPath)
+C:\Windows\SysWOW64\Redemption.dll=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Office\Office14\EXCEL.EXE=$(AppPath)
+C:\Windows\System32\msxml6.dll=$(WinSysPath)
+C:\Windows\SysWOW64\MSFLXGRD.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\MSMASK32.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\FM20.DLL=$(WinSysPath)
+C:\Windows\SysWOW64\comdlg32.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\MSCOMCT2.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\COMCTL32.OCX=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Windows\SysWOW64\msado60_Backcompat_i386.tlb=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Office\root\Office16\EXCEL.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Office\root\VFS\SystemX86\FM20.DLL=$(WinSysPath)
+C:\Program Files\Common Files\Bullzip\PDF Printer\API\COM\bzpdfc.dll=$(WinSysPath)
+C:\Windows\SysWOW64\msxml6.dll=$(WinSysPath)
+C:\Windows\System32\wiaaut.dll=$(WinSysPath)
+C:\Program Files (x86)\Business Objects\Common\3.5\crystalreportviewers115\ActiveXControls\CRViewer.dll=$(CommonFiles)\Business Objects\3.5\crystalreportviewers115\ActiveXControls
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\craxdrt.dll=$(CommonFiles)\Business Objects\3.5\bin
+C:\Windows\WinSxS\x86_microsoft.windows.gdiplus_6595b64144ccf1df_1.1.17763.379_none_7e5065a4762b3775\GdiPlus.dll=$(CommonFiles)\Business Objects\3.5\bin
+C:\Windows\System32\usp10.dll=$(WinSysPath)
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\craxddrt.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Windows\System32\msvcr71.dll=$(WinSysPath)
+C:\Windows\System32\mfc71u.dll=$(WinSysPath)
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crtowords_en.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\ufmanager.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u2l2000.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u2lcom.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u2ldts.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u2lexch.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u2lfinra.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u252000.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\U25dts.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u25samp1.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\Implode.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crqe.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crdb_ado.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crdb_dao.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crdb_odbc.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\querybuilder.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\sscsdk80.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\chartui.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\CRAnalyzer.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\p2ixbse.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crdb_dictionary.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\filedialog.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\sacommoncontrols.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crxf_pdf.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\ExportModeller.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crtslv.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crxf_rtf.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crxf_wordw.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crxf_xls.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u2fcr.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u2ftext.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u2ddisk.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\u2dapp.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\saxserialize.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\saxmlserialize.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\sacommlayer.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\prompt.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\ParameterDesigner.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\crlov.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Program Files (x86)\Business Objects\Common\3.5\bin\xerces-c_2_1_0.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Windows\System32\atl71.dll=$(WinSysPath)
+C:\Windows\System32\msvcp71.dll=$(WinSysPath)
+C:\Windows\SysWOW64\MSHFLXGD.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\MSSTDFMT.DLL=$(WinSysPath)
+C:\Windows\WinSxS\x86_microsoft.windows.gdiplus_6595b64144ccf1df_1.1.18362.356_none_5f5cd939821dcaa0\GdiPlus.dll=$(CommonFiles)\Business Objects\3.5\bin
+C:\Windows\SysWOW64\DBGRID32.OCX=$(WinSysPath)
+
+[Package|Brick Invoicing|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\SEJ\Desktop\brickinv.exe=No
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=No
+C:\Users\SEJ\Desktop\BrickInv.exe=No
+C:\Windows\System32\Redemption.dll=No
+C:\Program Files (x86)\Microsoft Office\Office14\EXCEL.EXE=No
+C:\Program Files (x86)\Microsoft Office\root\Office16\EXCEL.EXE=No
+
+[Package|Brick Invoicing|Distribution]
+Type=single
+Size=
+Title=Brick Invoicing
+
+[Package|Brick Invoicing|Package]
+PackageFolder=C:\Users\SEJ\Taylor Maxwell Group Ltd\ITProgs - Documents\Brick\Head Office Programs\Invoicing\NEW Wizard
+ProjectFolder=C:\Users\SEJ\Taylor Maxwell Group Ltd\ITProgs - Documents\Brick\Head Office Programs\Invoicing\v21.01.00\Source
+ServerSideCab=
+File1=C:\Users\SEJ\Taylor Maxwell Group Ltd\ITProgs - Documents\Brick\Head Office Programs\Invoicing\NEW Wizard\setup.exe
+File2=C:\Users\SEJ\Taylor Maxwell Group Ltd\ITProgs - Documents\Brick\Head Office Programs\Invoicing\NEW Wizard\Setup.Lst
+File3=C:\Users\SEJ\Taylor Maxwell Group Ltd\ITProgs - Documents\Brick\Head Office Programs\Invoicing\NEW Wizard\BrickInv.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+[Package|Brick Invoicing|IconGroups]
+Group0=TM Applications
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|Brick Invoicing|TM Applications]
+Icon1=brickinv.exe
+Title1=Brick Invoicing
+StartIn1=$(AppPath)
+Key1=Icon1

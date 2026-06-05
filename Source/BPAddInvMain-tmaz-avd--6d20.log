@@ -1,0 +1,4 @@
+Line 180: Class MSMask.MaskEdBox of control txtInvoiceDate was not a loaded control class.
+Line 193: Class MSMask.MaskEdBox of control txtInvoiceDueDate was not a loaded control class.
+Line 206: Class MSFlexGridLib.MSFlexGrid of control grdBPInvoice was not a loaded control class.
+Line 223: Class MSFlexGridLib.MSFlexGrid of control grdOrder was not a loaded control class.

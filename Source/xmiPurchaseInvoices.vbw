@@ -1,0 +1,12 @@
+backform = 161, 161, 1220, 807, C, 138, 138, 1197, 784, C
+Login = 22, 29, 926, 455, C, 132, 168, 998, 623, C
+GENDeclarations = 77, 5, 905, 632, C
+BranchSelect = 132, 174, 947, 658, C, 154, 196, 1020, 651, C
+xmlDeclarations = 22, 73, 1253, 666, 
+RMSDeclarations = 66, 87, 912, 539, C
+frmPrinters = 110, 145, 1260, 796, C, 88, 116, 1238, 767, C
+Dynamics = 75, 75, 1107, 708, 
+ADORoutines = 0, 0, 0, 0, C
+menu = 92, 92, 1226, 674, , 115, 115, 1159, 761, C
+xmlInvoice = 0, 0, 0, 0, C
+coff_header = 0, 0, 0, 0, C

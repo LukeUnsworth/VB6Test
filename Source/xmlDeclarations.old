@@ -1,0 +1,59 @@
+Attribute VB_Name = "Module1"
+Option Explicit
+
+' IF YOU ADD VARIABLES HERE REMEMBER TO INITIALISE THEM IN NODEINITEVENT
+
+' InvoiceHeader fields
+
+Public gstrAddress1 As String
+Public gstrAddress2 As String
+Public gstrAddress3 As String
+Public gstrBuyersCodeForSupplier As String
+Public gstrCity As String
+Public gstrCountry As String
+Public gdteDeliveryDate As Date
+Public gstrDeliveryNoteReference As String
+Public gstrInvoiceCurrency As String
+Public InvoiceDate As Date
+Public gstrPostCode As String
+Public gstrState As String
+Public gstrSuppliersInvoiceNumber As String
+Public TaxPointDate As Date
+Public VATCode As String
+
+Public curInvoiceHashTotal As Currency ' accumulates line totals for final check before writing header
+
+' InvoiceLine Fields as arrays
+
+Public BuyersCallOffNumber As String ' Keep as string because suppliers key in order number by mistake
+                                     ' Test for numeric later
+Public BuyersOrderNumber As String
+Public SuppliersLineNumber As Integer
+Public SuppliersProductCode As String
+Public SuppliersDescription As String
+Public BuyersProductCode As String
+Public sizeshape As String
+Public qty As Currency
+Public BPGBP As Currency
+Public BPcurncy As Currency
+Public Per As String
+Public BPLineVal As Currency
+
+Public BPDiscountPercent As Currency
+Public BPDiscValGBP As Currency
+
+Public PackSize As Currency
+
+' InvoiceTotal fields
+
+Public InvoiceNetTotal As Currency
+Public InvoiceSettlementDiscountTotal As Currency
+Public InvoiceTaxableTotal As Currency
+Public InvoiceTaxTotal As Currency
+Public InvoiceNetPayableTotal As Currency
+Public InvoiceGrossPayableTotal As Currency
+
+Public gboolEAN As Boolean
+Public gboolPrintFlag As Boolean
+Public gboolImportFlag As Boolean
+
