@@ -714,7 +714,7 @@ End Sub
 Private Sub updateInvoices()
 
 Dim CoffNo As String
-Dim orderNo As String
+Dim Orderno As String
 Dim customer As String
 Dim DelAddress As String
 
@@ -737,15 +737,15 @@ With rsEDIInvoiceHead
     Do Until .EOF
         'Loop through invoice headers
         If Trim(llun(!ADDRESS1)) = "" Then
-           Call getThisOrderCOFFNo(Trim(!SuppliersInvoiceNumber), orderNo, CoffNo)
-           If orderNo = "" Then
+           Call getThisOrderCOFFNo(Trim(!SuppliersInvoiceNumber), Orderno, CoffNo)
+           If Orderno = "" Then
                MsgBox "Order No not found for " & Trim(!SuppliersInvoiceNumber)
                GoTo NextRecord
            Else
                'Get site address details for this order
-               Call getOrderDeliveryAddress(orderNo, customer, DelAddress)
+               Call getOrderDeliveryAddress(Orderno, customer, DelAddress)
                If DelAddress = "" Or customer = "" Then
-                   MsgBox "Delivery address or customer not found for " & Trim(orderNo)
+                   MsgBox "Delivery address or customer not found for " & Trim(Orderno)
                    GoTo NextRecord
                Else
                    'Call getCustomerAddress(Customer, DelAddress)
@@ -860,10 +860,18 @@ With rsEDIInvoiceLine
                 End If
                 'Check for ibstock surcharge line
                 If Trim(!BuyersCodeForSupplier) = "IBSTOC0001" Or Trim(!BuyersCodeForSupplier) = "FORTIC0001" Then
+                    'Skip this if the line has already been checked, or the buyer's order number is blank
+                    If !LineChecked Or Trim(!BuyersOrderLineNumber) = "0" Then
+                        'If the surcharge already exists on the invoice
+                        If Not getThisInvoiceSurcharge(Trim(!SuppliersInvoiceNumber)) Then
+                            'Call ProcessSurcharge(rsEDIInvoiceLine)
+                        End If
+                    End If
+                    
                     'Check the invoice date is between 1st April and 31st September 2022
-                    Dim invoiceDate As Date
-                    invoiceDate = getThisInvoiceDate(!SuppliersInvoiceNumber)
-                    If invoiceDate >= "01/06/2026" Then
+                    Dim InvoiceDate As Date
+                    InvoiceDate = getThisInvoiceDate(!SuppliersInvoiceNumber)
+                    If InvoiceDate >= "01/06/2026" Then
                         'Check if surcharge exists on invoice, if it doesn't then add the surcharge line
                         If getThisInvoiceSurcharge(Trim(!SuppliersInvoiceNumber)) = False Then
                             Dim originalLineBP As Currency
@@ -939,16 +947,11 @@ End Sub
 
 
 Public Sub ProcessSurcharge(rsEDI As Recordset)
-    'Skip this if the line has already been checked, or the buyer's order number is blank
-    If rsEDI!LineChecked Or Trim(rsEDI!BuyersOrderLineNumber) = "0" Then Exit Sub
-    'If the surcharge already exists on the invoice, skip it PULL THIS OUT AND WRAP AROUND SUB CALL
-    If getThisInvoiceSurcharge(Trim(rsEDI!SuppliersInvoiceNumber)) Then Exit Sub
-    
-    Dim invoiceDate As Date
-    invoiceDate = getThisInvoiceDate(rsEDI!SuppliersInvoiceNumber)
+    Dim InvoiceDate As Date
+    InvoiceDate = getThisInvoiceDate(rsEDI!SuppliersInvoiceNumber)
     'Get the surcharge header. If it doesn't exist, skip.
     Dim surchargeAmt As String
-    surchargeAmt = GetSurchargeAmount(rsEDI!BuyersOrderNo, rsEDI!BuyersCodeForSupplier, invoiceDate)
+    surchargeAmt = GetSurchargeAmount(rsEDI!BuyersOrderNo, rsEDI!BuyersCodeForSupplier, InvoiceDate)
     'If an empty string is returned then no surcharge is active.
     If Len(surchargeAmt) = 0 Then Exit Sub
     
@@ -1015,21 +1018,21 @@ Public Sub ProcessSurcharge(rsEDI As Recordset)
     
 End Sub
 
-Public Function GetSurchargeAmount(orderNo As String, supplierCode As String, invoiceDate As Date) As String
+Public Function GetSurchargeAmount(Orderno As String, suppliercode As String, InvoiceDate As Date) As String
     Dim rsTemp As ADODB.Recordset
 
     Set rsTemp = New ADODB.Recordset
     Set rsTemp.ActiveConnection = TMBInvConnection
     
-    Dim sql As String
-    sql = "SELECT * FROM sop_lines"
-    sql = sql & " INNER JOIN SurchargeHeaders ON SurchargeHeaders.Supplier = '" & UCase(supplierCode) & "'"
-    sql = sql & " WHERE sop_lines.orderno = '" & Trim(orderNo) & "'"
-    sql = sql & " AND SurchargeHeaders.EffectiveDate <= '" + invoiceDate + "'"
-    sql = sql & " AND SurchargeHeaders.Archived = 0"
-    sql = sql & " AND sop_lines.CommentType = 'I'"
-    sql = sql & " AND UPPER(sop_lines.description1) LIKE '%SURCHARGE%'"
-    sql = sql & " ORDER BY SurchargeHeaders.EffectiveDate Desc"
+    Dim SQL As String
+    SQL = "SELECT * FROM sop_lines"
+    SQL = SQL & " INNER JOIN SurchargeHeaders ON SurchargeHeaders.Supplier = '" & UCase(suppliercode) & "'"
+    SQL = SQL & " WHERE sop_lines.orderno = '" & Trim(Orderno) & "'"
+    SQL = SQL & " AND SurchargeHeaders.EffectiveDate <= '" + InvoiceDate + "'"
+    SQL = SQL & " AND SurchargeHeaders.Archived = 0"
+    SQL = SQL & " AND sop_lines.CommentType = 'I'"
+    SQL = SQL & " AND UPPER(sop_lines.description1) LIKE '%SURCHARGE%'"
+    SQL = SQL & " ORDER BY SurchargeHeaders.EffectiveDate Desc"
     rsTemp.Open qsql, TMBInvConnection, adOpenStatic, adLockReadOnly, adCmdText
 
     If rsTemp.BOF Or rsTemp.EOF Then
@@ -1196,7 +1199,7 @@ Set rsTemp = Nothing
 
 End Function
 
-Private Sub getThisOrderCOFFNo(SuppInvNo As String, ByRef orderNo As String, ByRef CoffNo As String)
+Private Sub getThisOrderCOFFNo(SuppInvNo As String, ByRef Orderno As String, ByRef CoffNo As String)
 
 Dim rsTemp As ADODB.Recordset
 
@@ -1212,10 +1215,10 @@ qsql = qsql & " WHERE SuppliersInvoiceNumber = '" & UCase(SuppInvNo) & "'"
 rsTemp.Open qsql, TMBInvConnection, adOpenStatic, adLockReadOnly, adCmdText
 
 If rsTemp.BOF Or rsTemp.EOF Then
-    orderNo = ""
+    Orderno = ""
     CoffNo = ""
 Else
-    orderNo = Trim(rsTemp!BuyersOrderNumber)
+    Orderno = Trim(rsTemp!BuyersOrderNumber)
     CoffNo = Trim(rsTemp!BuyersCallOffNumber)
 End If
 
@@ -1224,11 +1227,11 @@ Set rsTemp = Nothing
 
 End Sub
 
-Private Function getSupplierVATNo(supplierCode As String)
+Private Function getSupplierVATNo(suppliercode As String)
 
 Dim rsSupplier As Recordset
 
-qsql = "SELECT TXRGNNUM FROM PM00200 WHERE VENDORID = '" & Trim(supplierCode) & "'"
+qsql = "SELECT TXRGNNUM FROM PM00200 WHERE VENDORID = '" & Trim(suppliercode) & "'"
 Set rsSupplier = dbCM.OpenRecordset(qsql, dbOpenSnapshot)
 
 If rsSupplier.BOF And rsSupplier.EOF Then
@@ -1240,9 +1243,9 @@ End If
 
 End Function
 
-Sub getOrderDeliveryAddress(orderNo, ByRef customer As String, ByRef DelAddress As String)
+Sub getOrderDeliveryAddress(Orderno, ByRef customer As String, ByRef DelAddress As String)
 
-qsql = "SELECT * FROM dbo_sop_header WHERE orderno='" & Trim(orderNo) & "'"
+qsql = "SELECT * FROM dbo_sop_header WHERE orderno='" & Trim(Orderno) & "'"
 Set rsOrdHead = dbCM.OpenRecordset(qsql, dbOpenSnapshot)
 
 If rsOrdHead.BOF And rsOrdHead.EOF Then
